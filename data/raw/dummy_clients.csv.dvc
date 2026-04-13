@@ -1,0 +1,5 @@
+outs:
+- md5: a33d855d8e6d528d0bba87afaecd6476
+  size: 101
+  hash: md5
+  path: dummy_clients.csv

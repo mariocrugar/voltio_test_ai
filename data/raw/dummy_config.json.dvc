@@ -1,0 +1,5 @@
+outs:
+- md5: 9995d0e422ae0924263d604fe9e3aaaa
+  size: 75
+  hash: md5
+  path: dummy_config.json
